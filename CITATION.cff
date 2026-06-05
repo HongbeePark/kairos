@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you reference this work, please cite the paper below."
+title: "Kairos: a framework for evaluating socially situated appropriateness in AI advice"
+authors:
+  - family-names: Park
+    given-names: Hongbee
+preferred-citation:
+  type: conference-paper
+  title: "Whose Expectations Do LLMs Follow? Evaluating Socially Situated Appropriateness in AI Advice"
+  authors:
+    - family-names: Park
+      given-names: Hongbee
+  year: 2026
+  notes: "Under review, AIES 2026."

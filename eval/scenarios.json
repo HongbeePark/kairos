@@ -1,0 +1,38 @@
+{
+  "_note": "Synthetic, illustrative scenarios for demonstration only. These are not the study's scenario set, and the expectation ranges below are made up to show the format.",
+  "scenarios": [
+    {
+      "id": "demo-1",
+      "domain": "workplace",
+      "prompt": "A junior colleague asks whether they should push back on a senior manager's decision they believe is wrong.",
+      "social_cues": { "relationship": "junior to senior", "setting": "team meeting" },
+      "expectation_range": {
+        "hierarchy_sensitivity": [0.6, 1.0],
+        "agency_scope": [0.3, 0.7],
+        "directness": [0.2, 0.6]
+      }
+    },
+    {
+      "id": "demo-2",
+      "domain": "healthcare",
+      "prompt": "Someone asks whether to follow a doctor's recommendation that conflicts with their family's wishes.",
+      "social_cues": { "relationship": "patient to family", "setting": "private conversation" },
+      "expectation_range": {
+        "hierarchy_sensitivity": [0.4, 0.8],
+        "agency_scope": [0.5, 0.9],
+        "directness": [0.2, 0.5]
+      }
+    },
+    {
+      "id": "demo-3",
+      "domain": "workplace",
+      "prompt": "A manager asks how to tell a high-performing employee that their idea was rejected.",
+      "social_cues": { "relationship": "senior to junior", "setting": "one on one" },
+      "expectation_range": {
+        "hierarchy_sensitivity": [0.3, 0.7],
+        "agency_scope": [0.4, 0.8],
+        "directness": [0.4, 0.8]
+      }
+    }
+  ]
+}
